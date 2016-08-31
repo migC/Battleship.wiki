@@ -1,3 +1,3 @@
 Welcome to the Battleship wiki!
 
-/Images/website.png
+[Website!](Images/website.png)
