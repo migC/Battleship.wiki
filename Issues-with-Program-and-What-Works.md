@@ -31,3 +31,5 @@ What works at the moment?
 *	Exploding sound effect is used when either player hits a target.
 *	Bubbling and sinking effect is used when either player sinks a ship.
 
+Update underneath here in case there is something missing:
+* 
