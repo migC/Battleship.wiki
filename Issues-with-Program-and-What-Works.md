@@ -33,7 +33,7 @@ What works at the moment?
 
 What Needs to be added:
 
-[[Images/issues.png]]
+[[Images/issues.jpg]]
 
 Update underneath here in case there is something missing:
 * 
