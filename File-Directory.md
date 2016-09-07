@@ -1,9 +1,11 @@
 Battleship Folder
+
 FOLDER
 -	Bin
 -	Lib
 -	Resources
 -	Src
+
 FILES
 -	Build.sh
 -	Clean.sh
@@ -14,11 +16,14 @@ FILES
 
 
 Bin Folder  (From Battleship Foler)
+
 FOLDERS
 -	Debug
+
 Debug Folder
 FOLDERS
 -	Resources
+
 FILES
 -	Battleship.exe
 -	Battleship.pdb
@@ -44,6 +49,7 @@ FILES
 -	Zlib1.dll
 
 Resources Folder
+
 FOLDER
 -	Animations
 -	Bundles
@@ -51,24 +57,29 @@ FOLDER
 -	Images
 -	Panels
 -	Sounds
+
 FILES
 -	Highscores.txt
 -	SwinGame.icns
 -	SwinGame.ico
+
 Animations Folder
 FILES
 -	Splash.txt
 -	Startup.txt
+
 Bundles Folder
 FILES
 -	FileDialog.txt
 -	Splash.txt
+
 Fonts Folder
 FILES
 -	Arial.ttf
 -	Cour.ttf
 -	Ffaccess.ttf
 -	Maven_pro_regular.ttf
+
 Images Folder
 FILES
 -	Deploy.png
@@ -104,9 +115,11 @@ FILES
 -	Swinburne.png
 -	SwinGameAni.png
 -	SwinGameAni.png
+
 Panels Folder
 FILES
 -	FileDialog.txt
+
 Sounds Folder
 FILES
 -	Error.mp3
@@ -124,20 +137,25 @@ FILES
 -	cygpath
 -	SwinGame.dll
 -	SwinGame.dll.mdb
+
 FOLDERS
 -	Godly
 -	Mac
 -	Sdl13
 -	Win
+
 godly Folder
 FILES
 -	libSGSDK.dylib
+
 mac Folder
 FILES
 -	libSGSDK.dylib
+
 sdl13 Folder
 FILES
 -	libSGSDK.dylib
+
 win Folder
 FILES
 -	jpeg.dll
@@ -160,6 +178,7 @@ FILES
 -	smpeg.dll
 -	swingame.rc
 -	zlib1.dll
+
 src Folder (From Battleship Folder)
 FILES
 -	DeploymentController.vb
@@ -172,8 +191,10 @@ FILES
 -	HighScoreController.vb
 -	MenuController.vb
 -	UtilityFunctions.vb
+
 FOLDERS
 -	Model
+
 Model Folder
 FILES
 -	AIHardPlayer.vb
@@ -201,24 +222,29 @@ FOLDER
 -	Images
 -	Panels
 -	Sounds
+
 FILES
 -	Highscores.txt
 -	SwinGame.icns
 -	SwinGame.ico
+
 Animations Folder
 FILES
 -	Splash.txt
 -	Startup.txt
+
 Bundles Folder
 FILES
 -	FileDialog.txt
 -	Splash.txt
+
 Fonts Folder
 FILES
 -	Arial.ttf
 -	Cour.ttf
 -	Ffaccess.ttf
 -	Maven_pro_regular.ttf
+
 Images Folder
 FILES
 -	Deploy.png
@@ -254,9 +280,11 @@ FILES
 -	Swinburne.png
 -	SwinGameAni.png
 -	SwinGameAni.png
+
 Panels Folder
 FILES
 -	FileDialog.txt
+
 Sounds Folder
 FILES
 -	Error.mp3
