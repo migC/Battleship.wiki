@@ -33,10 +33,14 @@ What works at the moment?
 *	Bubbling and sinking effect is used when either player sinks a ship.
 
 What Needs to be added:
-*Please refer to the word document on the repository.
-*The "You Lose" image needs to appear when the player is defeated by the A.I.
-*The only difficulty that works is the easy difficulty.
-*Enable the "You Lose" animation or image to appear.
+*       Please refer to the word document on the repository.
+*       The "You Lose" image needs to appear when the player is defeated by the A.I.
+*       Enable the "You Lose" animation or image to appear.
+*       The only difficulty that works is the easy difficulty. 
+*       Enable the use of the medium and hard difficulties.
+*       Change grid values from 0-9 to 1-10
+*       Make sure there aren't any gaps in the grid so the chips can be better positioned on the board.
+*       
 
 Extension Ideas:
 * Have a back button in the menu throughout the game because users aren't given an indication as to how to go back to a previous page or leave the game.
