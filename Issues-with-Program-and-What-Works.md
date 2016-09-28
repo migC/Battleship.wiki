@@ -5,7 +5,8 @@ Issues with Battleship Program:
 *	Naming is limited to 3 letters?
 *	AI and Enemy names are used at random and not consistent.
 *	The game only works on one difficulty which means no matter what difficulty you set it too you are playing on easy not matter what.
-*	Score and name are only recorded for the session meaning that the score stays on the board until the window is closed. The results return to default set scoreboard when window is closed and opened again.
+*	Score and name are only recorded for the session meaning that the score stays on the board until the window is closed. 
+*       The results return to default set scoreboard when window is closed and opened again.
 *	Shots are still recorded even though the player already shot in that place. So it stacks.
 *	Grid set up is wrong. Should be 1-10 instead of 0-9.
 *	Screen immediately goes to the main menu when player loses.
@@ -32,10 +33,14 @@ What works at the moment?
 *	Bubbling and sinking effect is used when either player sinks a ship.
 
 What Needs to be added:
-
 *Please refer to the word document on the repository.
+*The "You Lose" image needs to appear when the player is defeated by the A.I.
+*The only difficulty that works is the easy difficulty.
+*Enable the "You Lose" animation or image to appear.
 
 Extension Ideas:
 * Have a back button in the menu throughout the game because users aren't given an indication as to how to go back to a previous page or leave the game.
 *Have an animation for hitting a target or when a red square appears on the board like an explosion.
 *Have an animation where if you or the opponent misses a target a splash animation is used when the color of the tile changes to blue.
+*Have a win or lose animation appear when the player either wins or loses.
+*Have a sound effect or song for each time a player wins or loses the game.
