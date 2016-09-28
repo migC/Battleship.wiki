@@ -44,8 +44,8 @@ What Needs to be added:
 *       
 
 Extension Ideas:
-* Have a back button in the menu throughout the game because users aren't given an indication as to how to go back to a previous page or leave the game.
-*Have an animation for hitting a target or when a red square appears on the board like an explosion.
-*Have an animation where if you or the opponent misses a target a splash animation is used when the color of the tile changes to blue.
-*Have a win or lose animation appear when the player either wins or loses.
-*Have a sound effect or song for each time a player wins or loses the game.
+*      Have a back button in the menu throughout the game because users aren't given an indication as to how to go back to a previous page or leave the game.
+*      Have an animation for hitting a target or when a red square appears on the board like an explosion.
+*      Have an animation where if you or the opponent misses a target a splash animation is used when the color of the tile changes to blue.
+*      Have a win or lose animation appear when the player either wins or loses.
+*      Have a sound effect or song for each time a player wins or loses the game.
