@@ -33,7 +33,9 @@ What works at the moment?
 
 What Needs to be added:
 
-[[Images/issues.png]]
+*Please refer to the word document on the repository.
 
-Update underneath here in case there is something missing:
-* 
+Extension Ideas:
+* Have a back button in the menu throughout the game because users aren't given an indication as to how to go back to a previous page or leave the game.
+*Have an animation for hitting a target or when a red square appears on the board like an explosion.
+*Have an animation where if you or the opponent misses a target a splash animation is used when the color of the tile changes to blue.
