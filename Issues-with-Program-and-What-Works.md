@@ -40,6 +40,7 @@ What Needs to be added:
 *       Enable the use of the medium and hard difficulties.
 *       Change grid values from 0-9 to 1-10
 *       Make sure there aren't any gaps in the grid so the chips can be better positioned on the board.
+*       Prevent the player and A.I. from getting an extra turn when they hit a target and get a red square fill in.
 *       
 
 Extension Ideas:
