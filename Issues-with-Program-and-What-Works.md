@@ -38,7 +38,7 @@ What Needs to be added:
 *       Enable the "You Lose" animation or image to appear.
 *       The only difficulty that works is the easy difficulty. 
 *       Enable the use of the medium and hard difficulties.
-*       Change grid values from 0-9 to 1-10
+*       Change grid values from 0-9 to 1-10.
 *       Make sure there aren't any gaps in the grid so the chips can be better positioned on the board.
 *       Prevent the player and A.I. from getting an extra turn when they hit a target and get a red square fill in.
 *       
@@ -49,3 +49,12 @@ Extension Ideas:
 *      Have an animation where if you or the opponent misses a target a splash animation is used when the color of the tile changes to blue.
 *      Have a win or lose animation appear when the player either wins or loses.
 *      Have a sound effect or song for each time a player wins or loses the game.
+*      Alter row and column values from 0-9 to 1-10.
+*      Make sure there are no gaps between clicking the tile and where the object is placed.
+*      Add more characters to names if need be.
+*      The score and/or game state need to be saved and updated so that it doesn’t reset when you close and re-enter the program.
+*      Only uses one music track. Change if necessary.
+*      Make sure the number of shots taken doesn’t increase when you click a tile that has already been filled in.
+*      Find a way to keep the tile on the screen when rotating the ship.
+*      As well as when you uses the direction pad when you are placing the ships.
+
