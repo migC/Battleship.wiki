@@ -15,7 +15,7 @@ FILES
 -	Run.sh
 
 
-Bin Folder  (From Battleship Foler)
+Bin Folder  (From Battleship Folder)
 
 FOLDERS
 -	Debug
