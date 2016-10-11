@@ -1,3 +1,3 @@
 Welcome to the Battleship wiki!
 
-[[Images/difficulties.png]]
+[[Images/battleship_opening_screen.png]]
