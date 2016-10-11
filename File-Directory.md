@@ -181,38 +181,38 @@ FILES
 
 src Folder (From Battleship Folder)
 FILES
--	DeploymentController.vb
--	DiscoveryController.vb
--	EndingGameController.vb
--	GameController.vb
--	GameLogic.vb
--	GameResources.vb
--	GameState.vb
--	HighScoreController.vb
--	MenuController.vb
--	UtilityFunctions.vb
+-	DeploymentController.cs
+-	DiscoveryController.cs
+-	EndingGameController.cs
+-	GameController.cs
+-	GameLogic.cs
+-	GameResources.cs
+-	GameState.cs
+-	HighScoreController.cs
+-	MenuController.cs
+-	UtilityFunctions.cs
 
 FOLDERS
 -	Model
 
 Model Folder
 FILES
--	AIHardPlayer.vb
--	AIMediumPlayer.vb
--	AIOption.vb
--	AIPlayer.vb
--	AttackResult.vb
--	BattleShipsGame.vb
--	Direction.vb
--	ISeaGrid.vb
--	Player.vb
--	ResultOfAttack.vb
--	SeaGrid.vb
--	SeaGridAdapter.vb
--	Ship.vb
--	ShipName.vb
--	Tile.vb
--	TileView.vb
+-	AIHardPlayer.cs
+-	AIMediumPlayer.cs
+-	AIOption.cs
+-	AIPlayer.cs
+-	AttackResult.cs
+-	BattleShipsGame.cs
+-	Direction.cs
+-	ISeaGrid.cs
+-	Player.cs
+-	ResultOfAttack.cs
+-	SeaGrid.cs
+-	SeaGridAdapter.cs
+-	Ship.cs
+-	ShipName.cs
+-	Tile.cs
+-	TileView.cs
 
 Resources Folder (From Battleship Folder)
 FOLDER
