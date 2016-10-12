@@ -5,3 +5,5 @@ This is where all the screenshots will be displayed.
 [[Images/hit_and_miss.png]]
 
 [[Images/battleship_win.png]]
+
+[[Images/you_lose.png]]
