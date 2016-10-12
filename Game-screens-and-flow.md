@@ -7,3 +7,5 @@ This is where all the screenshots will be displayed.
 [[Images/battleship_win.png]]
 
 [[Images/you_lose.png]]
+
+[[Images/recorded_score.png]]
